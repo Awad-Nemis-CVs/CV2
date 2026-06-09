@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CV — عوض عبد العليم | Creative Format</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            *,
+            *::before,
+            *::after {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                font-family: "Cairo", sans-serif;
+                background: #cbd5cb;
+                color: #1a0533;
+                padding: 0;
+                margin: 0;
+            }
+
+            body > .cover-page {
+                padding: 60px 40px !important;
+                margin: 20px auto !important;
+            }
+
+            body > .cv-cre {
+                margin: 20px auto !important;
+                padding: 0 !important;
+            }
+            .cv-cre {
+                max-width: 800px;
+                margin: 0 auto;
+                background: #fafafa;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            }
+
+            /* The Creative Purple Gradient Header */
+            .cv-cre-head {
+                background: linear-gradient(135deg, #1a0533, #3d1460);
+                padding: 35px 40px 30px;
+                position: relative;
+            }
+            .cv-cre-head::after {
+                content: "";
+                position: absolute;
+                bottom: -15px;
+                left: 0;
+                right: 0;
+                height: 30px;
+                background: #fafafa;
+                clip-path: ellipse(55% 100% at 50% 100%);
+            }
+
+            .cv-cre-name {
+                font-size: 2.2rem;
+                font-weight: 900;
+                color: #fff;
+                margin-bottom: 5px;
+            }
+            .cv-cre-role {
+                font-size: 0.95rem;
+                color: rgba(255, 255, 255, 0.85);
+                margin-bottom: 15px;
+                letter-spacing: 0.03em;
+                font-weight: 600;
+            }
+            .cv-cre-tags {
+                display: flex;
+                gap: 8px;
+                flex-wrap: wrap;
+                margin-bottom: 12px;
+            }
+            .cv-cre-tag {
+                background: rgba(167, 139, 250, 0.25);
+                color: #d8b4fe;
+                font-size: 0.75rem;
+                font-weight: 700;
+                padding: 4px 12px;
+                border-radius: 20px;
+                border: 1px solid rgba(167, 139, 250, 0.4);
+            }
+            .cv-cre-contact {
+                display: flex;
+                gap: 15px;
+                flex-wrap: wrap;
+                font-size: 0.8rem;
+                color: rgba(255, 255, 255, 0.7);
+            }
+
+            /* Cover Page */
+            .cover-page {
+                min-height: 1123px !important;
+                background: #fff;
+                padding: 0 !important;
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+            }
+
+            .cover-content {
+                color: #000;
+                max-width: 680px;
+                padding: 60px;
+                text-align: center;
+            }
+
+            .cover-title {
+                font-family: "Cairo", sans-serif;
+                font-size: 2.3rem;
+                font-weight: 900;
+                margin-bottom: 35px;
+                letter-spacing: 0.08em;
+            }
+
+            .cover-text {
+                font-size: 1rem;
+                line-height: 2.15;
+                text-align: center;
+                color: #000;
+            }
+
+            /* Body Layout */
+            .cv-cre-body {
+                padding: 40px 40px 30px;
+                display: grid;
+                grid-template-columns: 1fr 220px; /* Reversed for RTL */
+                gap: 30px;
+            }
+
+            .cv-cre-sec-title {
+                font-size: 1rem;
+                font-weight: 800;
+                color: #6d28d9;
+                margin-bottom: 12px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            .cv-cre-sec-title::after {
+                content: "";
+                flex: 1;
+                height: 1px;
+                background: linear-gradient(
+                    to left,
+                    rgba(109, 40, 217, 0.3),
+                    transparent
+                );
+            }
+
+            .about-txt {
+                font-size: 0.85rem;
+                color: #444;
+                line-height: 1.8;
+                margin-bottom: 25px;
+                text-align: justify;
+            }
+
+            /* Timeline */
+            .cv-cre-tl {
+                padding-right: 18px;
+                border-right: 2px solid rgba(109, 40, 217, 0.2);
+            }
+            .cv-cre-e {
+                position: relative;
+                padding-right: 15px;
+                margin-bottom: 20px;
+            }
+            .cv-cre-e::before {
+                content: "";
+                position: absolute;
+                right: -21px;
+                top: 6px;
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background: #6d28d9;
+            }
+            .cv-cre-pos {
+                font-size: 0.95rem;
+                font-weight: 800;
+                color: #1a0533;
+            }
+            .cv-cre-co {
+                font-size: 0.85rem;
+                color: #6d28d9;
+                margin-bottom: 3px;
+                font-weight: 700;
+            }
+            .cv-cre-per {
+                font-size: 0.8rem;
+                color: #888;
+                margin-bottom: 6px;
+            }
+            .cv-cre-bul {
+                list-style: none;
+            }
+            .cv-cre-bul li {
+                font-size: 0.85rem;
+                color: #555;
+                padding-right: 14px;
+                position: relative;
+                margin-bottom: 4px;
+                line-height: 1.6;
+            }
+            .cv-cre-bul li::before {
+                content: "◆";
+                position: absolute;
+                right: 0;
+                color: #a78bfa;
+                font-size: 0.7rem;
+                top: 3px;
+            }
+
+            /* Sidebar */
+            .cv-cre-side-head {
+                font-size: 0.9rem;
+                font-weight: 800;
+                color: #6d28d9;
+                margin-bottom: 12px;
+                border-bottom: 1px solid rgba(109, 40, 217, 0.2);
+                padding-bottom: 5px;
+            }
+
+            .pill-container {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+                margin-bottom: 20px;
+            }
+            .cv-cre-pill {
+                display: inline-block;
+                font-size: 0.75rem;
+                font-weight: 700;
+                color: #6d28d9;
+                background: #ede9fe;
+                border-radius: 20px;
+                padding: 4px 10px;
+            }
+
+            .pd-item {
+                margin-bottom: 8px;
+            }
+            .pd-label {
+                font-size: 0.75rem;
+                color: #888;
+                font-weight: 600;
+                display: block;
+            }
+            .pd-val {
+                font-size: 0.85rem;
+                color: #222;
+                font-weight: 700;
+            }
+
+            .lang-row {
+                display: flex;
+                justify-content: space-between;
+                font-size: 0.85rem;
+                margin-bottom: 6px;
+            }
+            .lang-lv {
+                color: #6d28d9;
+                font-weight: 700;
+            }
+
+            @media (max-width: 768px) {
+                .cv-cre-body {
+                    grid-template-columns: 1fr;
+                }
+                .cv-cre-tl {
+                    border-right: none;
+                    padding-right: 0;
+                }
+                .cv-cre-e::before {
+                    display: none;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <!-- COVER PAGE -->
+        <div class="cv-cre cover-page">
+            <div class="cover-content">
+                <div class="cover-title">تعريف بطالب الوظيفة</div>
+                <p class="cover-text">
+                    حضرت للمملكة العربية السعودية بتاريخ 2/11/2008 لتدريب فنيين
+                    شركة الزامل والرشيد دورات تدريبية تابعة لمكتب العمل على
+                    دوائر التحكم واعمال التمديدات. عملت لمدة 15 عام في أعمال
+                    الصيانه بكبري المستشفيات الخاصة بالمدينة المنورة كفني كهرباء
+                    ومشرف على التسكين بالاضافه لبعض المهام الخاصة بصيانه السكن
+                    ومتابعة كافة فواتير الكهرباء والماء الخاصة به. عملت لمدة 3
+                    سنوات بفندق مركيور بجدة كمشرف وفني كهرباء بالإضافة إلى صيانة
+                    المكيفات واعمال الصيانة الخاصة بالسباكة والدهانات حتى
+                    المستجدات مثل تركيب جدران الجبس بورد وتقسيم الغرف ودهانها.
+                    لدى خبره في مجال الحاسب الآلي وخاصة برنامج الاكسل. أمتلك
+                    رخصة قيادة سارية المفعول وسيارة تحت امر صاحب العمل. لدى
+                    اشتراك في الهيئة الهندسية السعودية كفني كهرباء وإقامة قابلة
+                    للنقل. أتمتع بالقدرة على تحمل المسؤولية سواء الناحيه
+                    الإدارية أو الفنية والمبادرة في حل أي مشكله أو عطل دون النظر
+                    إلى نوع العطل أو التخصص سواء كان كهرباء أو مكيفات أو سباكة
+                    أو نجاره أو حتى تقسيم الغرف.
+                </p>
+            </div>
+        </div>
+
+        <!-- MAIN CV PAGE -->
+        <div class="cv-cre">
+            <div class="cv-cre-head">
+                <div class="cv-cre-name">عوض عبد العليم</div>
+                <div class="cv-cre-role">
+                    مشرف و فني صيانة عام · الفنادق والمنشآت الصحية
+                </div>
+
+                <div class="cv-cre-tags">
+                    <span class="cv-cre-tag">الأنظمة الكهربائية</span>
+                    <span class="cv-cre-tag">التحكم الأوتوماتيكي</span>
+                    <span class="cv-cre-tag">التكييف المركزي (HVAC)</span>
+                    <span class="cv-cre-tag">الصيانة الوقائية</span>
+                </div>
+
+                <div class="cv-cre-contact">
+                    <span>📞 0537941192</span>
+                    <span>✉️ awadabdelalimat@gmail.com</span>
+                    <span>📍 المملكة العربية السعودية</span>
+                    <span>🪪 إقامة قابلة للنقل</span>
+                </div>
+            </div>
+
+            <div class="cv-cre-body">
+                <div>
+                    <div class="cv-cre-sec-title">الملخص المهني</div>
+                    <p class="about-txt">
+                        مشرف صيانة عام يمتلك خبرة 17 عامًا متواصلة في قيادة فرق
+                        الصيانة الكهربائية والميكانيكية بالفنادق الدولية
+                        والمستشفيات الكبرى داخل المملكة العربية السعودية. يتمتع
+                        بكفاءة عالية في تطبيق برامج الصيانة الوقائية والتصحيحية،
+                        وإدارة العمليات اليومية، وتصميم دوائر التحكم
+                        الأوتوماتيكية، مع التزام راسخ بأعلى معايير الجودة
+                        والسلامة المهنية.
+                    </p>
+
+                    <div class="cv-cre-sec-title">الخبرة المهنية</div>
+                    <div class="cv-cre-tl">
+                        <div class="cv-cre-e">
+                            <div class="cv-cre-pos">مشرف صيانة</div>
+                            <div class="cv-cre-co">
+                                فندق ميركيور الحمراء · جدة
+                            </div>
+                            <div class="cv-cre-per">2023 – 2026</div>
+                            <ul class="cv-cre-bul">
+                                <li>
+                                    الإشراف الكامل على الصيانة الكهربائية
+                                    والميكانيكية وأنظمة التكييف المركزي.
+                                </li>
+                                <li>
+                                    قيادة فريق فنيين وضمان الاستجابة الفورية
+                                    لجميع بلاغات الأعطال.
+                                </li>
+                                <li>
+                                    تصميم جدول الصيانة الوقائية وضمان التشغيل
+                                    المستمر 24/7.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-cre-e">
+                            <div class="cv-cre-pos">مشرف الصيانة العامة</div>
+                            <div class="cv-cre-co">
+                                فندق الحرم · المدينة المنورة
+                            </div>
+                            <div class="cv-cre-per">2021 – 2023</div>
+                            <ul class="cv-cre-bul">
+                                <li>
+                                    قيادة مشاريع التطوير والتحديث الشامل للبنية
+                                    التحتية.
+                                </li>
+                                <li>
+                                    تنسيق أعمال المقاولين الخارجيين وإعداد
+                                    التقارير الشهرية للإدارة.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-cre-e">
+                            <div class="cv-cre-pos">
+                                مشرف صيانة وفني كهرباء أول
+                            </div>
+                            <div class="cv-cre-co">مستشفى الدار قباء · جدة</div>
+                            <div class="cv-cre-per">2009 – 2021</div>
+                            <ul class="cv-cre-bul">
+                                <li>
+                                    إشراف على الصيانة الكهربائية في منشأة صحية
+                                    تضم أكثر من 200 سرير.
+                                </li>
+                                <li>
+                                    تصميم لوحات التوزيع الكهربائي ودوائر التحكم
+                                    الأوتوماتيكية.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-cre-e">
+                            <div class="cv-cre-pos">مدرب صناعي معتمد</div>
+                            <div class="cv-cre-co">
+                                الأكاديمية السعودية للغات والتدريب · الدمام
+                            </div>
+                            <div class="cv-cre-per">2008 – 2009</div>
+                            <ul class="cv-cre-bul">
+                                <li>
+                                    تدريب فنيي الزامل والرشيد على الكهرباء
+                                    الصناعية ودوائر التحكم.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="cv-cre-side-head">البيانات الشخصية</div>
+                    <div class="pd-item">
+                        <span class="pd-label">الجنسية</span>
+                        <span class="pd-val">مصري</span>
+                    </div>
+                    <div class="pd-item">
+                        <span class="pd-label">تاريخ الميلاد</span>
+                        <span class="pd-val">6 أكتوبر 1978</span>
+                    </div>
+                    <div class="pd-item">
+                        <span class="pd-label">هيئة المهندسين</span>
+                        <span class="pd-val">456740 (سارية)</span>
+                    </div>
+                    <div class="pd-item" style="margin-bottom: 20px">
+                        <span class="pd-label">رخصة القيادة</span>
+                        <span class="pd-val">سارية ✓</span>
+                    </div>
+
+                    <div class="cv-cre-side-head">المهارات الفنية</div>
+                    <div class="pill-container">
+                        <span class="cv-cre-pill">الأنظمة الكهربائية</span>
+                        <span class="cv-cre-pill">التحكم الأوتوماتيكي</span>
+                        <span class="cv-cre-pill">HVAC</span>
+                        <span class="cv-cre-pill">إدارة فرق الصيانة</span>
+                        <span class="cv-cre-pill">الصيانة الوقائية</span>
+                        <span class="cv-cre-pill">السباكة وشبكات المياه</span>
+                        <span class="cv-cre-pill">قراءة المخططات</span>
+                    </div>
+
+                    <div class="cv-cre-side-head">التعليم</div>
+                    <div style="margin-bottom: 15px">
+                        <div
+                            style="
+                                font-size: 0.85rem;
+                                font-weight: 700;
+                                color: #1a0533;
+                            "
+                        >
+                            دبلوم فني صناعي
+                        </div>
+                        <div style="font-size: 0.75rem; color: #666">
+                            كهرباء — إصلاح وصيانة المعدات | 1998
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 20px">
+                        <div
+                            style="
+                                font-size: 0.85rem;
+                                font-weight: 700;
+                                color: #1a0533;
+                            "
+                        >
+                            معهد إعداد معلمين
+                        </div>
+                        <div style="font-size: 0.75rem; color: #666">
+                            شعبة كهرباء
+                        </div>
+                    </div>
+
+                    <div class="cv-cre-side-head">اللغات</div>
+                    <div class="lang-row">
+                        <span>العربية</span>
+                        <span class="lang-lv">لغة أم</span>
+                    </div>
+                    <div class="lang-row">
+                        <span>الإنجليزية</span>
+                        <span class="lang-lv">جيد</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
